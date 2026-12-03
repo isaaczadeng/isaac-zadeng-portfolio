@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>ISAAC_ZADENG | Personal Portfolio</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--line:#24354d;--text:#edf4ff;--muted:#9aabc2;--blue:#62bdff;--green:#8be0b1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,#132c47 0,transparent 32%),var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#080d18eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1050px;margin:auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;letter-spacing:2px;color:var(--blue)}nav{display:flex;gap:17px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:13px}nav a:hover{color:var(--blue)}
+main{max-width:1050px;margin:auto;padding:30px 18px}.hero{min-height:440px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:42px 0}
+.tag{color:var(--green);font-size:11px;letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.03;margin:14px 0}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);max-width:590px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-block;padding:11px 17px;border-radius:9px;border:1px solid #2b587a;background:#123552;color:white;text-decoration:none;font-size:13px}.btn.alt{background:transparent;border-color:var(--line);color:var(--text)}
+.visual{min-height:300px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#14263c,#0b1320);display:grid;place-items:center;position:relative;overflow:hidden}.orbit{width:210px;height:210px;border:1px solid #47759a;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 55px #2584c733}.monogram{width:145px;height:145px;border-radius:28px;background:linear-gradient(145deg,#1e5d86,#102338);display:grid;place-items:center;font-size:48px;font-weight:900;letter-spacing:3px;box-shadow:0 15px 40px #0008}.visual small{position:absolute;bottom:18px;color:#91a9c3;letter-spacing:2px;font-size:10px}
+section{padding:35px 0}.section-head{margin-bottom:20px}.section-head small{color:var(--green);letter-spacing:2px;font-size:10px}.section-head h2{margin:5px 0;font-size:28px}.section-head p{color:var(--muted);margin:0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,var(--panel),#0c1421);border:1px solid var(--line);border-radius:14px;padding:20px}.card .symbol{font-size:24px}.card h3{margin:10px 0 6px}.card p{margin:0;color:var(--muted);font-size:13px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:18px}.aboutbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}.aboutbox p{color:var(--muted);font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pill{font-size:12px;color:#c9e7ff;border:1px solid #31526f;background:#10243a;padding:7px 10px;border-radius:20px}
+.project{min-height:165px}.project a{color:var(--blue);font-size:13px;text-decoration:none}
+.contact{background:linear-gradient(120deg,#10243a,#101a2b);border:1px solid var(--line);border-radius:18px;padding:25px}.contact p{color:var(--muted);font-size:14px}
+footer{text-align:center;padding:28px 15px;border-top:1px solid var(--line);color:#71839b;font-size:11px;letter-spacing:2px}
+@media(max-width:720px){.nav{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding:25px 0}.visual{min-height:230px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">ISAAC_ZADENG</div><nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home">
+<div><div class="tag">WELCOME TO MY DIGITAL SPACE</div><h1>Hi, I'm<br><span>ISAAC_ZADENG.</span></h1><p>A young learner exploring technology, creative editing, gaming and ethical cybersecurity. This is my personal portfolio — a place to share what I learn and create.</p><div class="actions"><a class="btn" href="#projects">Explore my work ↗</a><a class="btn alt" href="#about">About me</a></div></div>
+<div class="visual"><div class="orbit"><div class="monogram">IZ</div></div><small>LEARN · CREATE · IMPROVE</small></div>
+</section>
+<section id="about"><div class="section-head"><small>01 / ABOUT</small><h2>A little about me</h2><p>My interests, goals and creative journey.</p></div><div class="about"><div class="aboutbox"><h3>Who I am</h3><p>I'm Isaac. I enjoy learning new digital skills, exploring how technology works, creating visual designs and writing ideas. I believe every small project is a chance to improve.</p></div><div class="aboutbox"><h3>My goal</h3><p>To keep learning, build useful projects, create original work and use technology responsibly. This portfolio will grow as I gain experience.</p></div></div></section>
+<section id="skills"><div class="section-head"><small>02 / INTERESTS</small><h2>What I’m learning</h2><p>Areas I enjoy exploring and improving.</p></div><div class="grid">
+<div class="card"><div class="symbol">🎨</div><h3>Creative Editing</h3><p>Learning image design, video editing, layouts and visual storytelling.</p></div>
+<div class="card"><div class="symbol">🛡️</div><h3>Cybersecurity</h3><p>Learning online safety, privacy, security basics and ethical practices.</p></div>
+<div class="card"><div class="symbol">💻</div><h3>Technology</h3><p>Exploring websites, useful apps, AI tools and how digital things work.</p></div>
+<div class="card"><div class="symbol">🎮</div><h3>Gaming</h3><p>Enjoying games, learning teamwork and exploring game design ideas.</p></div>
+<div class="card"><div class="symbol">✍️</div><h3>Writing</h3><p>Writing poems, reflections, ideas and short pieces in my own style.</p></div>
+<div class="card"><div class="symbol">📚</div><h3>Learning</h3><p>Building knowledge step by step and keeping notes of new discoveries.</p></div>
+</div></section>
+<section id="projects"><div class="section-head"><small>03 / MY WORK</small><h2>Projects & creations</h2><p>A place to showcase things I make as I learn.</p></div><div class="grid">
+<div class="card project"><div class="symbol">🌐</div><h3>My First Website</h3><p>A personal website project made while learning web design.</p></div>
+<div class="card project"><div class="symbol">📝</div><h3>Poems & Writing</h3><p>Original poems, thoughts and creative writing.</p></div>
+<div class="card project"><div class="symbol">🎬</div><h3>Editing Experiments</h3><p>Design and video-editing practice projects.</p></div>
+</div></section>
+<section id="contact"><div class="contact"><div class="section-head"><small>04 / SAY HELLO</small><h2>Thanks for visiting</h2></div><p>This portfolio is a work in progress. I’ll add more projects and learning updates over time.</p><p><strong>Privacy note:</strong> For safety, don't publish your home address, phone number, school details or private account information on a public portfolio.</p></div></section>
+</main><footer>ISAAC_ZADENG · PERSONAL PORTFOLIO · KEEP LEARNING</footer>
+</body></html>
